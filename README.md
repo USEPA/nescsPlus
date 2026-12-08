@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Nescs
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.1.3.
